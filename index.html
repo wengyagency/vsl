@@ -335,13 +335,16 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
   }
 }
 {
-  // Where leads go. Set before launch (Make webhook → Telegram).
-  const WEBHOOK = 'https://hook.eu1.make.com/ifauvekwkzxtg3g6hivezqoa2786meyz';
+  // Leads go to the Wengy CRM (www.wengy.co/admin): it saves the lead, sends it to Telegram and emails a copy.
+  const WEBHOOK = 'https://www.wengy.co/api/lead.php';
   const THANK_YOU = '/thank-you';
 
   const params = new URLSearchParams(location.search);
   const utm = {};
-  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid'].forEach((k) => { const v = params.get(k); if (v) utm[k] = v; });
+  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id','gclid','gbraid','wbraid','fbclid','msclkid','ttclid'].forEach((k) => { const v = params.get(k); if (v) utm[k] = v; });
+
+  let landing = location.href;
+  try { landing = sessionStorage.getItem('w_landing') || landing; sessionStorage.setItem('w_landing', landing); } catch (e) {}
 
   const form = document.getElementById('lead-form');
   const f = form.elements, err = document.getElementById('form-err'), btn = document.getElementById('submit-btn');
@@ -386,7 +389,7 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
     if (f.company_url.value) return;
     const bad = Object.keys(rules).filter(check);
     if (bad.length) { f[bad[0]].focus(); err.textContent = bad.length > 1 ? 'Please fill in all fields correctly.' : rules[bad[0]](f[bad[0]].value.trim()); err.classList.add('on'); return; }
-    const body = new URLSearchParams({ name: f.name.value.trim(), phone: '+1 ' + fmt(digits(f.phone.value)), email: f.email.value.trim(), techs: f.techs.value, budget: f.budget.value, source: 'HVAC VSL page', page: location.href, ...utm });
+    const body = new URLSearchParams({ name: f.name.value.trim(), phone: '+1 ' + fmt(digits(f.phone.value)), email: f.email.value.trim(), techs: f.techs.value, budget: f.budget.value, niche: 'hvac', industry: 'HVAC', message: 'VSL landing (vsl.wengy.co)', page_url: location.href, landing_page: landing, referrer: document.referrer, submitted_at: new Date().toISOString(), ...utm });
     btn.disabled = true; btn.textContent = 'Sending…';
     try {
       if (WEBHOOK) await fetch(WEBHOOK, { method: 'POST', mode: 'no-cors', body });
