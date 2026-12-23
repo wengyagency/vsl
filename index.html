@@ -158,6 +158,25 @@ section.tight{padding:56px 0}
 .deal h3{font-size:clamp(30px,3.6vw,42px)}
 .price-line{margin-top:14px;font-size:19px}
 .price-line b{color:var(--blue)}
+.price-line a{color:var(--blue);font-size:16px}
+.tiers{display:grid;gap:16px;margin-top:28px}
+@media(min-width:720px){.tiers{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.tiers{grid-template-columns:repeat(4,1fr)}}
+.tier{display:flex;flex-direction:column;padding:26px 22px;border-radius:24px;background:#fff;border:1px solid var(--line-2);box-shadow:var(--shadow)}
+.tier.tmax{background:#0f1426;color:#eef1fb;border-color:#0f1426}
+.tier .t-price{font-family:var(--display);font-weight:400;font-size:52px;line-height:1;color:var(--blue)}
+.tier.tmax .t-price{color:#9fb3ff}
+.tier .t-price small{font-family:var(--sans);font-size:15px;font-weight:600;color:var(--ink-2)}
+.tier.tmax .t-price small,.tier.tmax .t-inc,.tier.tmax li{color:#c7cde3}
+.tier h3{margin-top:10px;font-size:19px;line-height:1.3}
+.tier .t-inc{margin-top:14px;font-size:13.5px;font-weight:700;color:var(--ink-2)}
+.tier ul{margin-top:10px;list-style:none;display:grid;gap:8px;flex:1;align-content:start}
+.tier li{position:relative;padding-left:22px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.tier li::before{content:"✓";position:absolute;left:0;color:#1f7a55;font-weight:700}
+.tier.tmax li::before{color:#3ecf8e}
+.tier li b{color:inherit}
+.tier .btn{margin-top:20px;width:100%}
+.tiers-note{margin-top:14px;font-size:14px;color:var(--ink-2)}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -225,6 +244,7 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
         <label class="f"><span>Monthly ad budget <em>*</em></span><select name="budget" required><option value="">Select</option><option>Not advertising yet</option><option>Under $2,000</option><option>$2,000–$5,000</option><option>$5,000–$10,000</option><option>$10,000+</option></select></label>
       </div>
       <div class="hp" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="plan" value="">
       <button class="btn" type="submit" id="submit-btn">Get my free lead-flow audit →</button>
       <div class="err" id="form-err" role="alert"></div>
       <p class="note">No contracts · No spam</p>
@@ -317,10 +337,51 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
         <h3 style="margin-top:10px">2x leads in 60 days. Or we work free until we get there.</h3>
         <p>Twice as many leads in 60 days, compared with your average for the last three months. If we don't keep that promise, we keep working for free until we do. You only pay for the ads.</p>
         <p>No management fee until your first booked job — for up to 30 days.</p>
-        <p class="price-line">Plans start from <b>$790/month</b>. Ad spend is separate.</p>
+        <p class="price-line">Plans start from <b>$790/month</b>. Ad spend is separate. <a href="#pricing">See all packages ↓</a></p>
         <p class="fine">Terms apply. Ad spend is separate and goes straight to the ad platforms. Terms are different for each company — we agree on them with you and put them in writing before we start.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="tight" id="pricing" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Packages</span>
+    <h2 style="margin-top:12px">Wengy packages <span class="blue">for HVAC</span></h2>
+    <div class="tiers">
+      <div class="tier"><div class="t-price">$790<small>/mo</small></div><h3>Urgent leads from Google</h3><ul>
+        <li>Google Search Ads, done for you: repair, replacement and installation</li>
+        <li>Strategy for your city, services and season</li>
+        <li>Call and form tracking</li>
+        <li>The ad account is yours</li>
+        <li>Regular reports and a shared chat with our team</li></ul>
+        <a class="btn" href="#form" data-plan="$790 — Urgent leads from Google">Call me →</a></div>
+      <div class="tier"><div class="t-price">$1,290<small>/mo</small></div><h3>Repair and install leads from several channels</h3><p class="t-inc">Everything in $790, plus:</p><ul>
+        <li>Local Services Ads: pay per lead, not per click</li>
+        <li>Meta Ads for system replacement and installation</li>
+        <li>Retargeting people who looked but didn't reach out</li>
+        <li>Seasonal ad creatives: AC in summer, heating in winter</li>
+        <li>A landing page for your ads</li>
+        <li>A call script for your dispatcher</li></ul>
+        <a class="btn" href="#form" data-plan="$1,290 — Repair and install from several channels">Call me →</a></div>
+      <div class="tier"><div class="t-price">$3,890<small>/mo</small></div><h3>Booked all year</h3><p class="t-inc">Everything in $1,290, plus:</p><ul>
+        <li>A website with SEO structure for your services and cities</li>
+        <li>SEO, GEO and AEO: found on Google, on maps and in AI answers</li>
+        <li>YouTube Ads</li>
+        <li>Full social media management</li>
+        <li>Maintenance plan promotion to fill the slow season</li>
+        <li>Regular strategy calls</li></ul>
+        <a class="btn" href="#form" data-plan="$3,890 — Booked all year">Call me →</a></div>
+      <div class="tier tmax"><div class="t-price">$7,790<small>/mo</small></div><h3>You just do the jobs</h3><p class="t-inc">Everything in $3,890, plus:</p><ul>
+        <li><b>Auto Booking: We close, you do the job.</b> We close the customers and hand you booked jobs. +5% only on sales we close</li>
+        <li>One-on-one work with the founder: strategy led by the founder personally</li>
+        <li>24/7 support</li>
+        <li>TikTok Ads, X Ads and ChatGPT Ads</li>
+        <li>Email outreach to realtors, property managers and builders to grow referrals</li>
+        <li>Regular audit of all your marketing</li></ul>
+        <a class="btn" href="#form" data-plan="$7,790 — You just do the jobs">Call me →</a></div>
+    </div>
+    <p class="tiers-note">Prices per month. Ad spend is separate and goes straight to the ad platforms.</p>
   </div>
 </section>
 
@@ -372,6 +433,8 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
 
   const form = document.getElementById('lead-form');
   const f = form.elements, err = document.getElementById('form-err'), btn = document.getElementById('submit-btn');
+  // A package button fills the plan field, so the lead shows which package they picked.
+  document.querySelectorAll('[data-plan]').forEach((a) => a.addEventListener('click', () => { f.plan.value = a.dataset.plan; }));
   const digits = (v) => { let d = v.replace(/\D/g, ''); if (d.length > 10 && d[0] === '1') d = d.slice(1); return d.slice(0, 10); };
   const fmt = (d) => d.length > 6 ? `(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}` : d.length > 3 ? `(${d.slice(0,3)}) ${d.slice(3)}` : d.length ? `(${d}` : '';
   f.phone.addEventListener('input', () => { f.phone.value = fmt(digits(f.phone.value)); });
@@ -413,7 +476,7 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
     if (f.company_url.value) return;
     const bad = Object.keys(rules).filter(check);
     if (bad.length) { f[bad[0]].focus(); err.textContent = bad.length > 1 ? 'Please fill in all fields correctly.' : rules[bad[0]](f[bad[0]].value.trim()); err.classList.add('on'); return; }
-    const body = new URLSearchParams({ name: f.name.value.trim(), phone: '+1 ' + fmt(digits(f.phone.value)), email: f.email.value.trim(), techs: f.techs.value, budget: f.budget.value, niche: 'hvac', industry: 'HVAC', message: 'VSL landing (vsl.wengy.co)', page_url: location.href, landing_page: landing, referrer: document.referrer, submitted_at: new Date().toISOString(), ...utm });
+    const body = new URLSearchParams({ name: f.name.value.trim(), phone: '+1 ' + fmt(digits(f.phone.value)), email: f.email.value.trim(), plan: f.plan.value, techs: f.techs.value, budget: f.budget.value, niche: 'hvac', industry: 'HVAC', message: 'VSL landing (vsl.wengy.co)', page_url: location.href, landing_page: landing, referrer: document.referrer, submitted_at: new Date().toISOString(), ...utm });
     btn.disabled = true; btn.textContent = 'Sending…';
     try {
       if (WEBHOOK) await fetch(WEBHOOK, { method: 'POST', mode: 'no-cors', body });
