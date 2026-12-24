@@ -177,6 +177,19 @@ section.tight{padding:56px 0}
 .tier li b{color:inherit}
 .tier .btn{margin-top:20px;width:100%}
 .tiers-note{margin-top:14px;font-size:14px;color:var(--ink-2)}
+.sub-head{margin-top:10px;font-size:20px;font-weight:600;color:var(--ink)}
+.cta-center .terms-note{margin-top:8px}
+.step-n{margin-top:14px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.back{border:0;background:none;color:var(--ink-2);font-size:13px;font-weight:600;cursor:pointer;text-transform:none;letter-spacing:0}
+.step[hidden]{display:none}
+.f.consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px}
+.f.consent input{width:18px;height:18px;margin-top:3px;flex:none;accent-color:var(--blue)}
+.f.consent span{display:block;margin:0;font-size:12.5px;font-weight:400;line-height:1.5;color:var(--ink-2)}
+.f.consent span a{color:var(--blue)}
+.f.consent small{flex-basis:100%}
+.f.consent{flex-wrap:wrap}
+footer a{color:inherit}
+@media(max-width:600px){.unmute{top:10px;bottom:auto;left:auto;right:10px;padding:7px 12px;font-size:13px}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -207,7 +220,7 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
     <div class="hero-head">
       <span class="kicker">HVAC marketing agency</span>
       <h1>2x your leads <span class="blue">in 60 days.</span></h1>
-      <p class="terms-note">Terms apply · Ad spend is separate · <a href="#offer">See our promise</a></p>
+      <p class="sub-head">Or we work free until we do. For HVAC companies only.</p>
     </div>
     <div class="video" id="video">
       <video id="vsl" autoplay muted playsinline preload="auto" poster="media/vsl-v5-poster.jpg?v=5">
@@ -217,50 +230,38 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
     </div>
     <div class="cta-center">
       <a class="btn" href="#form">Get my free lead-flow audit →</a>
+      <p class="terms-note">Terms apply. Ad spend is separate. <a href="#offer">See the terms</a></p>
       <p class="proof-line"><b>320+ leads</b> · <b>$38 per lead</b> · <b>$270,000+ revenue</b> · Quick Help, San Jose</p>
     </div>
   </div>
 </section>
 
-<div class="form-box form-top" id="form">
-  <div class="wrap form-grid">
-    <div>
-      <span class="kicker">Your free lead-flow audit</span>
-      <h2 style="margin-top:12px">What happens next</h2>
-      <div class="next">
-        <div><b>1</b><span><strong>You fill out the form</strong>Takes 30 seconds</span></div>
-        <div><b>2</b><span><strong>We call you</strong>Within one business day, to set up a short call</span></div>
-        <div><b>3</b><span><strong>Free lead-flow audit</strong>Where your leads come from, how to get more — in every season</span></div>
-      </div>
-    </div>
-    <form id="lead-form" novalidate>
-      <h3>Get my free audit</h3>
-      <p class="sub">Takes 30 seconds.</p>
-      <label class="f"><span>Your name <em>*</em></span><input name="name" autocomplete="name" maxlength="60" placeholder="John Smith" required></label>
-      <label class="f"><span>Phone <em>*</em></span><div class="tel"><b>+1</b><input name="phone" type="tel" autocomplete="tel-national" inputmode="tel" maxlength="14" placeholder="(555) 123-4567" required></div></label>
-      <label class="f"><span>Email <em>*</em></span><input name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="100" placeholder="name@company.com" required></label>
-      <div class="two">
-        <label class="f"><span>Techs <em>*</em></span><select name="techs" required><option value="">Select</option><option>1–2</option><option>3–5</option><option>6–10</option><option>11–25</option><option>25+</option></select></label>
-        <label class="f"><span>Monthly ad budget <em>*</em></span><select name="budget" required><option value="">Select</option><option>Not advertising yet</option><option>Under $2,000</option><option>$2,000–$5,000</option><option>$5,000–$10,000</option><option>$10,000+</option></select></label>
-      </div>
-      <div class="hp" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></div>
-      <input type="hidden" name="plan" value="">
-      <button class="btn" type="submit" id="submit-btn">Get my free lead-flow audit →</button>
-      <div class="err" id="form-err" role="alert"></div>
-      <p class="note">No contracts · No spam</p>
-    </form>
-  </div>
-</div>
-
-<section class="tight">
+<section class="tight" id="results">
   <div class="wrap">
-    <span class="kicker">Sound familiar?</span>
-    <h2 style="margin-top:12px">Busy one week. <span class="blue">Quiet the next.</span></h2>
-    <div class="pain">
-      <div><small>Google Ads</small><b>$104</b><span>average cost of one HVAC lead</span></div>
-      <div><small>Angi</small><b>1 lead → 5</b><span>companies get the same lead</span></div>
-      <div><small>Slow season</small><b>Techs idle</b><span>payroll and trucks cost the same</span></div>
+    <span class="kicker">Results</span>
+    <h2 style="margin-top:12px">Real HVAC <span class="blue">clients</span></h2>
+    <div class="cases">
+      <div class="case">
+        <div class="case-head"><b>Quick Help</b><span>Full-service HVAC · San Jose, CA</span></div>
+        <div class="case-nums">
+          <div><b>320+</b><span>leads</span></div>
+          <div><b>$38</b><span>per lead</span></div>
+          <div><b>$270K+</b><span>revenue</span></div>
+          <div><b>8</b><span>months</span></div>
+        </div>
+        <p class="case-note">About one in five leads became a job.</p>
+      </div>
+      <div class="case">
+        <div class="case-head"><b>Canadian Touch</b><span>One HVAC service · Toronto, ON</span></div>
+        <div class="case-nums">
+          <div><b>100+</b><span>leads</span></div>
+          <div><b>$42</b><span>per lead</span></div>
+          <div><b>$100K+</b><span>revenue</span></div>
+        </div>
+        <p class="case-note">Think you're too small? They sell just one HVAC service.</p>
+      </div>
     </div>
+    <p class="fine-note">Every company is different, so your numbers can be different.</p>
   </div>
 </section>
 
@@ -299,35 +300,6 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
   </div>
 </section>
 
-<section class="tight">
-  <div class="wrap">
-    <span class="kicker">Results</span>
-    <h2 style="margin-top:12px">Real HVAC <span class="blue">clients</span></h2>
-    <div class="cases">
-      <div class="case">
-        <div class="case-head"><b>Quick Help</b><span>Full-service HVAC · San Jose, CA</span></div>
-        <div class="case-nums">
-          <div><b>320+</b><span>leads</span></div>
-          <div><b>$38</b><span>per lead</span></div>
-          <div><b>$270K+</b><span>revenue</span></div>
-          <div><b>8</b><span>months</span></div>
-        </div>
-        <p class="case-note">About one in five leads became a job.</p>
-      </div>
-      <div class="case">
-        <div class="case-head"><b>Canadian Touch</b><span>One HVAC service · Toronto, ON</span></div>
-        <div class="case-nums">
-          <div><b>100+</b><span>leads</span></div>
-          <div><b>$42</b><span>per lead</span></div>
-          <div><b>$100K+</b><span>revenue</span></div>
-        </div>
-        <p class="case-note">Think you're too small? They sell just one HVAC service.</p>
-      </div>
-    </div>
-    <p class="fine-note">Every company is different, so your numbers can be different.</p>
-  </div>
-</section>
-
 <section class="tight" id="offer" style="padding-top:0">
   <div class="wrap">
     <div class="deal">
@@ -349,43 +321,76 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
     <span class="kicker">Packages</span>
     <h2 style="margin-top:12px">Wengy packages <span class="blue">for HVAC</span></h2>
     <div class="tiers">
-      <div class="tier"><div class="t-price">$790<small>/mo</small></div><h3>Urgent leads from Google</h3><ul>
-        <li>Google Search Ads, done for you: repair, replacement and installation</li>
+      <div class="tier"><div class="t-price">$790<small>/mo</small></div><h3>Urgent leads</h3><ul>
+        <li><b>2 traffic sources</b>, done for you: repair, replacement and installation</li>
         <li>Strategy for your city, services and season</li>
         <li>Call and form tracking</li>
         <li>The ad account is yours</li>
         <li>Regular reports and a shared chat with our team</li></ul>
-        <a class="btn" href="#form" data-plan="$790 — Urgent leads from Google">Call me →</a></div>
+        <a class="btn" href="#form" data-plan="$790 — Urgent leads">Get my free lead-flow audit →</a></div>
       <div class="tier"><div class="t-price">$1,290<small>/mo</small></div><h3>Repair and install leads from several channels</h3><p class="t-inc">Everything in $790, plus:</p><ul>
-        <li>Local Services Ads: pay per lead, not per click</li>
-        <li>Meta Ads for system replacement and installation</li>
+        <li><b>+1 traffic source</b>, for system replacement and installation</li>
         <li>Retargeting people who looked but didn't reach out</li>
         <li>Seasonal ad creatives: AC in summer, heating in winter</li>
         <li>A landing page for your ads</li>
         <li>A call script for your dispatcher</li></ul>
-        <a class="btn" href="#form" data-plan="$1,290 — Repair and install from several channels">Call me →</a></div>
+        <a class="btn" href="#form" data-plan="$1,290 — Repair and install from several channels">Get my free lead-flow audit →</a></div>
       <div class="tier"><div class="t-price">$3,890<small>/mo</small></div><h3>Booked all year</h3><p class="t-inc">Everything in $1,290, plus:</p><ul>
         <li>A website with SEO structure for your services and cities</li>
-        <li>SEO, GEO and AEO: found on Google, on maps and in AI answers</li>
-        <li>YouTube Ads</li>
+        <li>SEO, GEO and AEO: found in search, on maps and in AI answers</li>
+        <li><b>5+ traffic sources</b></li>
         <li>Full social media management</li>
         <li>Maintenance plan promotion to fill the slow season</li>
         <li>Regular strategy calls</li></ul>
-        <a class="btn" href="#form" data-plan="$3,890 — Booked all year">Call me →</a></div>
+        <a class="btn" href="#form" data-plan="$3,890 — Booked all year">Get my free lead-flow audit →</a></div>
       <div class="tier tmax"><div class="t-price">$7,790<small>/mo</small></div><h3>You just do the jobs</h3><p class="t-inc">Everything in $3,890, plus:</p><ul>
         <li><b>Auto Booking: We close, you do the job.</b> We close the customers and hand you booked jobs. +5% only on sales we close</li>
         <li>One-on-one work with the founder: strategy led by the founder personally</li>
         <li>24/7 support</li>
-        <li>TikTok Ads, X Ads and ChatGPT Ads</li>
+        <li><b>5+ traffic sources</b></li>
         <li>Email outreach to realtors, property managers and builders to grow referrals</li>
         <li>Regular audit of all your marketing</li></ul>
-        <a class="btn" href="#form" data-plan="$7,790 — You just do the jobs">Call me →</a></div>
+        <a class="btn" href="#form" data-plan="$7,790 — You just do the jobs">Get my free lead-flow audit →</a></div>
     </div>
     <p class="tiers-note">Prices per month. Ad spend is separate and goes straight to the ad platforms.</p>
   </div>
 </section>
 
-<div class="cta-center" style="margin:8px 0 0"><a class="btn" href="#form">Get my free lead-flow audit →</a></div>
+<div class="form-box" id="form">
+  <div class="wrap form-grid">
+    <div>
+      <span class="kicker">Your free lead-flow audit</span>
+      <h2 style="margin-top:12px">What happens next</h2>
+      <div class="next">
+        <div><b>1</b><span><strong>Answer five quick questions</strong>Takes 30 seconds</span></div>
+        <div><b>2</b><span><strong>We call you</strong>Within one business day, to set up a short call</span></div>
+        <div><b>3</b><span><strong>Free lead-flow audit</strong>We look at your business and city and tell you honestly if we can double your leads</span></div>
+      </div>
+    </div>
+    <form id="lead-form" novalidate>
+      <h3>Get my free lead-flow audit</h3>
+      <p class="sub">Five quick questions · 30 seconds</p>
+      <div class="step" id="step1">
+        <p class="step-n">Step 1 of 2 · About your company</p>
+        <label class="f"><span>How many techs do you have? <em>*</em></span><select name="techs" required><option value="">Select</option><option>1–2</option><option>3–5</option><option>6–10</option><option>11–25</option><option>25+</option></select></label>
+        <label class="f"><span>Monthly ad budget <em>*</em></span><select name="budget" required><option value="">Select</option><option>Not advertising yet</option><option>Under $2,000</option><option>$2,000–$5,000</option><option>$5,000–$10,000</option><option>$10,000+</option></select></label>
+        <button class="btn" type="button" id="next-btn">Next →</button>
+      </div>
+      <div class="step" id="step2" hidden>
+        <p class="step-n">Step 2 of 2 · Where we can reach you <button type="button" class="back" id="back-btn">← Back</button></p>
+        <label class="f"><span>Your name <em>*</em></span><input name="name" autocomplete="name" maxlength="60" placeholder="John Smith" required></label>
+        <label class="f"><span>Phone <em>*</em></span><div class="tel"><b>+1</b><input name="phone" type="tel" autocomplete="tel-national" inputmode="tel" maxlength="14" placeholder="(555) 123-4567" required></div></label>
+        <label class="f"><span>Email <em>*</em></span><input name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="100" placeholder="name@company.com" required></label>
+        <label class="f consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that Wengy may call and text me at the number above about my request, including by automated means. Consent is not a condition of purchase. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="https://www.wengy.co/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></span></label>
+        <button class="btn" type="submit" id="submit-btn">Get my free lead-flow audit →</button>
+      </div>
+      <div class="hp" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="plan" value="">
+      <div class="err" id="form-err" role="alert"></div>
+      <p class="note">No contracts · No spam</p>
+    </form>
+  </div>
+</div>
 
 <section class="ps">
   <div class="wrap">
@@ -405,7 +410,7 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
   </div>
 </section>
 
-<footer>© 2026 Wengy · HVAC marketing · Results depend on budget, market and sales follow-up.</footer>
+<footer>© 2026 Wengy · HVAC marketing · Results depend on budget, market and sales follow-up. · <a href="https://www.wengy.co/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://www.wengy.co/terms-of-service" target="_blank" rel="noopener">Terms of Service</a></footer>
 
 <script>
 {
@@ -449,6 +454,7 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
     email: (v) => !v ? 'Please enter your email.' : emailOk(v) ? '' : 'Enter a valid email, e.g. name@company.com.',
 
     techs: (v) => v ? '' : 'Please choose how many techs you have.',
+    consent: () => f.consent.checked ? '' : 'Please agree so we can call you about your request.',
     budget: (v) => v ? '' : 'Please choose your monthly ad budget.',
   };
   const field = (n) => f[n].closest('.f');
@@ -470,13 +476,29 @@ src="https://www.facebook.com/tr?id=684701890686479&ev=PageView&noscript=1"
   f.email.addEventListener('input', () => { f.email.value = f.email.value.replace(/\s/g, ''); });
   f.name.addEventListener('input', () => { f.name.value = f.name.value.replace(/[0-9_@#$%^&*()=+!?<>{}\[\]\\\/|"~`:;,]/g, ''); });
 
+  // Two steps: company questions first, then contacts.
+  const step1 = document.getElementById('step1'), step2 = document.getElementById('step2');
+  const STEP1 = ['techs', 'budget'];
+  const showStep = (n) => { step1.hidden = n !== 1; step2.hidden = n !== 2; };
+  document.getElementById('next-btn').addEventListener('click', () => {
+    err.classList.remove('on');
+    const bad = STEP1.filter(check);
+    if (bad.some((n) => STEP1.includes(n))) showStep(1);
+    if (bad.length) { f[bad[0]].focus(); return; }
+    showStep(2); f.name.focus();
+    (window.dataLayer = window.dataLayer || []).push({ event: 'vsl_form_step2' });
+  });
+  document.getElementById('back-btn').addEventListener('click', () => showStep(1));
+  document.querySelectorAll('a[href="#form"]').forEach((a) => a.addEventListener('click', () => { if (!step2.hidden && !f.name.value) showStep(1); }));
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     err.classList.remove('on');
     if (f.company_url.value) return;
     const bad = Object.keys(rules).filter(check);
+    if (bad.some((n) => STEP1.includes(n))) showStep(1);
     if (bad.length) { f[bad[0]].focus(); err.textContent = bad.length > 1 ? 'Please fill in all fields correctly.' : rules[bad[0]](f[bad[0]].value.trim()); err.classList.add('on'); return; }
-    const body = new URLSearchParams({ name: f.name.value.trim(), phone: '+1 ' + fmt(digits(f.phone.value)), email: f.email.value.trim(), plan: f.plan.value, techs: f.techs.value, budget: f.budget.value, niche: 'hvac', industry: 'HVAC', message: 'VSL landing (vsl.wengy.co)', page_url: location.href, landing_page: landing, referrer: document.referrer, submitted_at: new Date().toISOString(), ...utm });
+    const body = new URLSearchParams({ name: f.name.value.trim(), phone: '+1 ' + fmt(digits(f.phone.value)), email: f.email.value.trim(), plan: f.plan.value, techs: f.techs.value, budget: f.budget.value, niche: 'hvac', industry: 'HVAC', message: 'VSL landing (vsl.wengy.co) · call/SMS consent: yes', page_url: location.href, landing_page: landing, referrer: document.referrer, submitted_at: new Date().toISOString(), ...utm });
     btn.disabled = true; btn.textContent = 'Sending…';
     try {
       if (WEBHOOK) await fetch(WEBHOOK, { method: 'POST', mode: 'no-cors', body });
